@@ -1,9 +1,9 @@
 {
- "last_id": "#0306446",
- "last_date": "2026-12-13",
- "count": 95288,
- "missing_in_latest": 32,
- "updated_at": "2026-12-13T21:10:58Z",
+ "last_id": "#0306530",
+ "last_date": "2026-12-14",
+ "count": 95338,
+ "missing_in_latest": 66,
+ "updated_at": "2026-12-14T10:21:38Z",
  "sources": [
   "ketquaday",
   "baomoi",
