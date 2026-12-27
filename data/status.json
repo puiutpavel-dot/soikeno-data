@@ -1,12 +1,11 @@
 {
- "last_id": "#0308036",
+ "last_id": "#0308037",
  "last_date": "2026-12-27",
- "count": 96943,
+ "count": 96944,
  "missing_in_latest": 0,
- "updated_at": "2026-12-27T04:45:16Z",
+ "updated_at": "2026-12-27T04:53:14Z",
  "sources": [
   "ketquaday",
-  "baomoi",
-  "archive"
+  "baomoi"
  ]
 }
